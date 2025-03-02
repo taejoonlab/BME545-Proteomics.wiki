@@ -3,9 +3,9 @@ Welcome to the wiki for the Protoemics.
 This site is designed for the "BME445/BME545 Advanced Proteomics" class at [UNIST](https://www.unist.ac.kr).
 
 # Data for the class
-* [[Data/ColonOrganoid]]
-* [[Data/RASopathy]]
-* [[Data/DNArepair]]
+* [[DataColonOrganoid]]
+* [[DataRASopathy]]
+* [[DataDNARepair]]
 
 * [Cristobal2017] Personalized proteome profiles of healthy and tumor human colon organoids reveal both individual diversity and basic features of colorectal cancer.
   * https://doi.org/10.1016/j.celrep.2016.12.016 
