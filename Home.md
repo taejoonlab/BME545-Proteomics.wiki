@@ -2,6 +2,19 @@ Welcome to the wiki for the Protoemics.
 
 This site is designed for the "BME445/BME545 Advanced Proteomics" class at [UNIST](https://www.unist.ac.kr).
 
+# Set up software
+* Proteowizard(RAW data conversion & viewer): https://proteowizard.sourceforge.io/
+* FragPipe: https://fragpipe.nesvilab.org/
+  * https://github.com/Nesvilab/FragPipe/releases
+  * Tutorial - https://fragpipe.nesvilab.org/docs/tutorial_fragpipe.html
+  * If you are using a Mac, 
+    1. Install Java via https://www.oracle.com/java/technologies/downloads/#jdk17-mac or https://www.azul.com/downloads/?package=jdk#zulu . If you are using M1/M2/chip, use "ARM" version. 
+    1. Download a FragPipe ZIP file ("without jre" version), and uncompress it.
+    1. Go to the Download folder, where the 'fragpipe' folder exists.
+    1. Go into "bin/" directory, and run 'fragpipe' script. 
+* SAGE: https://github.com/lazear/sage
+  * Tutorial - https://sage-docs.vercel.app/docs
+
 # Data for the class
 
 The class is designed for "active learning," so we will analyze real proteomics data. As a graduate student, it is recommended that you search for data related to your own research and analyze them by yourself (and with your colleague). 
